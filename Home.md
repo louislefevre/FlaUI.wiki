@@ -1,0 +1,1 @@
+- Update `ScrollPattern.SetScrollPercent` to have additional methods: `SetVerticalScrollPercent` and `SetHorizontalScrollPercent`.
