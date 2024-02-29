@@ -1,3 +1,4 @@
 - Update `ScrollPattern.SetScrollPercent` to have additional methods: `SetVerticalScrollPercent` and `SetHorizontalScrollPercent`.
 - Fix IsWindow10/11 issue.
 - Extend ItemRealizer with scrollbar (has TODO note).
+- Fix keyboard tooltip issue.
